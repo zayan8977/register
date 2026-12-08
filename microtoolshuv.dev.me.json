@@ -1,0 +1,11 @@
+{
+  "subdomain": "microtoolshub",
+  "domain": "thedev.me",
+  "email_or_discord": "alzayanmohammed@gmail.com",
+  "github_username": "zayan8977",
+  "description": "Micro Tools Hub web tools, AI suite, and multiplayer games.",
+  "records": {
+    "CNAME": ["https://micro-tools-hub-e1yd.onrender.com"]
+  },
+  "proxied": false
+}
